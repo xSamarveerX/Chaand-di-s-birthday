@@ -775,20 +775,87 @@
   </section>
 
   <script>
-    function openSurprise() {
-      const music = document.getElementById("bgMusic");
+  const bgMusic = document.getElementById("bgMusic");
+  const songPlayer = new Audio();
 
-      music.volume = 0.45;
+  let activeButton = null;
+  let backgroundWasPlaying = false;
 
-      music.play().catch(function(error) {
-        console.log("Music could not start automatically:", error);
-      });
+  function openSurprise() {
+    bgMusic.volume = 0.45;
+    bgMusic.play().catch(error => {
+      console.log("Background music could not start:", error);
+    });
 
-      document.getElementById("birthday").scrollIntoView({
-        behavior: "smooth"
+    document.getElementById("birthday").scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+
+  function clearActiveButton() {
+    if (activeButton) {
+      activeButton.classList.remove("is-playing");
+      activeButton = null;
+    }
+  }
+
+  function resumeBackground() {
+    if (backgroundWasPlaying) {
+      bgMusic.play().catch(error => {
+        console.log("Background music could not resume:", error);
       });
     }
-  </script>
+
+    backgroundWasPlaying = false;
+  }
+
+  function finishSong() {
+    clearActiveButton();
+    resumeBackground();
+  }
+
+  document.querySelectorAll(".song-heart").forEach(button => {
+    button.addEventListener("click", async () => {
+
+      // Pause the currently playing song
+      if (activeButton === button && !songPlayer.paused) {
+        songPlayer.pause();
+        finishSong();
+        return;
+      }
+
+      // Remember whether background music was playing
+      if (!activeButton) {
+        backgroundWasPlaying = !bgMusic.paused;
+      }
+
+      clearActiveButton();
+      songPlayer.pause();
+      bgMusic.pause();
+
+      activeButton = button;
+      activeButton.classList.add("is-playing");
+
+      songPlayer.src = button.dataset.audio;
+      songPlayer.load();
+
+      try {
+        await songPlayer.play();
+      } catch (error) {
+        console.error("Song could not play:", error);
+
+        if (activeButton === button) {
+          finishSong();
+        }
+
+        alert("This song isn't uploaded yet, or its file name needs checking.");
+      }
+    });
+  });
+
+  songPlayer.addEventListener("ended", finishSong);
+  songPlayer.addEventListener("error", finishSong);
+</script>
 
 </body>
 </html>
