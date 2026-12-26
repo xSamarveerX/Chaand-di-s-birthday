@@ -1,88 +1,821 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071b35">
-<title>For Chandni Dii 🩵</title>
-<style>
-:root{--night:#07182e;--blue:#0d2a49;--cyan:#9cecff;--soft:#d8f7ff;--white:#f4fbff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0,#17456a 0%,var(--night) 52%,#040d1c 100%);color:var(--white);font-family:Georgia,"Times New Roman",serif;min-height:100vh}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#d7faff88 1px,transparent 1px),radial-gradient(#8ceaff55 1px,transparent 1px);background-size:80px 80px,137px 137px;background-position:0 0,32px 45px;opacity:.35}
-.wrap{width:min(900px,92%);margin:auto;position:relative}.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;color:#bcefff;font-size:14px;letter-spacing:.08em}.heart{color:#9cecff}.page{display:none;min-height:78vh;padding:40px 0 60px;animation:fade .45s ease}.page.active{display:flex;align-items:center}.content{width:100%;text-align:center}.eyebrow{color:#9cecff;letter-spacing:.18em;text-transform:uppercase;font:12px Arial,sans-serif}.title{font-size:clamp(35px,7vw,68px);font-weight:normal;line-height:1.08;margin:18px 0}.sub{font-size:clamp(16px,3vw,21px);line-height:1.7;color:#c9e6f4;max-width:620px;margin:15px auto}.art{width:min(650px,100%);border-radius:20px;border:1px solid #9cecff33;box-shadow:0 0 45px #4ad8ff22;display:block;margin:28px auto}.btn{border:1px solid #9cecff88;background:#9cecff12;color:#e8fbff;padding:13px 22px;border-radius:30px;font-size:15px;cursor:pointer;transition:.2s;margin:8px}.btn:hover{background:#9cecff25;transform:translateY(-2px)}.navrow{display:flex;justify-content:space-between;gap:12px;margin-top:30px}.card{background:#b9efff0c;border:1px solid #9cecff26;border-radius:20px;padding:25px;margin:22px auto;max-width:650px}.letter{text-align:left;line-height:1.9;font-size:18px;color:#e0f5ff;white-space:pre-line}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;max-width:680px;margin:25px auto}.gallery img{width:100%;height:300px;object-fit:cover;border-radius:16px;border:1px solid #9cecff33}.song{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left}.song small{color:#b5dbe9;display:block;margin-top:5px}.music-note{font-size:24px;color:var(--cyan)}.footer{text-align:center;padding:20px;color:#8bb8ca;font:12px Arial,sans-serif}.progress{height:2px;background:#9cecff22;border-radius:2px;overflow:hidden;margin:10px 0 0}.progress span{display:block;height:100%;background:#9cecff;width:14%;transition:width .3s}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@media(max-width:550px){.page{min-height:75vh;padding:20px 0}.art{border-radius:13px}.letter{font-size:16px}.gallery img{height:250px}.navrow{margin-top:20px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Chandni Diiii 🩵</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --blue: #63cce8;
+      --deep-blue: #247eaa;
+      --ink: #31566c;
+      --soft: #f4fcff;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--ink);
+      background: #f4fcff;
+      overflow-x: hidden;
+    }
+
+    section {
+      min-height: 80vh;
+      padding: 90px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      scroll-margin-top: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 8vw, 4.8rem);
+      line-height: 1.15;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 6vw, 3rem);
+      margin-bottom: 18px;
+    }
+
+    p {
+      font-size: 0.98rem;
+      line-height: 1.9;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 0.72rem;
+      color: #398eae;
+      margin-bottom: 16px;
+    }
+
+    .subtitle {
+      margin: 18px auto 0;
+      max-width: 600px;
+      color: #54768a;
+    }
+
+    .opening {
+      min-height: 100svh;
+      background:
+        radial-gradient(circle at 20% 20%, #ffffff 0 3px, transparent 4px),
+        linear-gradient(145deg, #e8faff, #bceeff 55%, #f9fdff);
+    }
+
+    .opening .moon {
+      font-size: 4rem;
+      margin-bottom: 20px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .primary-button {
+      display: inline-block;
+      margin-top: 35px;
+      border: none;
+      border-radius: 50px;
+      padding: 15px 28px;
+      background: #48b9df;
+      color: white;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 10px 25px #4eb8db44;
+      transition: transform 0.25s, background 0.25s;
+    }
+
+    .primary-button:hover {
+      transform: translateY(-3px);
+      background: #299fc9;
+    }
+
+    .birthday {
+      background: linear-gradient(160deg, #c9f3ff, #e9faff 60%, #d8f4ff);
+    }
+
+    .birthday h1 {
+      color: #238bb6;
+    }
+
+    .birthday .big-heart {
+      font-size: 3rem;
+      margin-bottom: 18px;
+    }
+
+    .story {
+      background: linear-gradient(160deg, #d9f3ff, #effaff 55%, #d6efff);
+    }
+
+    .quote {
+      max-width: 720px;
+      margin: 28px auto;
+      padding: 30px 25px;
+      border-radius: 24px;
+      background: #ffffffb8;
+      box-shadow: 0 12px 35px #4d9fba15;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.35rem, 4vw, 2rem);
+      line-height: 1.6;
+      color: #317e9f;
+    }
+
+    .memories {
+      background: linear-gradient(150deg, #f1fbff, #d7f2fb, #effaff);
+    }
+
+    .image-card {
+      background: #ffffffd9;
+      padding: 14px;
+      border-radius: 25px;
+      box-shadow: 0 15px 40px #418eaa20;
+      margin: 30px auto;
+      max-width: 520px;
+    }
+
+    .image-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      border-radius: 17px;
+    }
+
+    .image-caption {
+      padding: 16px 8px 5px;
+      color: #548096;
+      font-size: 0.9rem;
+    }
+
+    .princess {
+      background: linear-gradient(145deg, #d6f6ff, #f5fcff, #c6efff);
+    }
+
+    .princess .image-card {
+      max-width: 390px;
+    }
+
+    .placeholder-note {
+      max-width: 600px;
+      margin: 18px auto 0;
+      font-size: 0.82rem;
+      line-height: 1.8;
+      color: #63879a;
+      font-style: italic;
+    }
+
+    .playlist {
+      background: linear-gradient(150deg, #e5f8ff, #c9efff, #f3fcff);
+    }
+
+    .playlist-intro {
+      max-width: 620px;
+      margin: 0 auto 35px;
+      color: #5b7d90;
+    }
+
+    .playlist-group {
+      text-align: left;
+      margin: 35px auto;
+      max-width: 700px;
+    }
+
+    .playlist-group h3 {
+      text-align: center;
+      color: #348eb2;
+      font-size: 1.55rem;
+      margin-bottom: 18px;
+    }
+
+    .song-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: #ffffffd9;
+      border: 1px solid #d8f2fb;
+      border-radius: 17px;
+      padding: 17px 18px;
+      margin: 12px 0;
+      box-shadow: 0 7px 20px #479db514;
+    }
+
+    .song-heart {
+      color: #51b8d9;
+      font-size: 1.25rem;
+      padding-top: 2px;
+    }
+
+    .song-name {
+      font-weight: 600;
+      color: #347e9d;
+      font-size: 0.98rem;
+    }
+
+    .song-dedication {
+      display: block;
+      margin-top: 5px;
+      color: #668596;
+      font-size: 0.85rem;
+      line-height: 1.7;
+      font-weight: 400;
+    }
+
+    .letter {
+      background: linear-gradient(150deg, #f3fcff, #d9f3ff, #eefaff);
+    }
+
+    .letter-paper {
+      text-align: left;
+      max-width: 760px;
+      margin: 30px auto 0;
+      padding: clamp(24px, 5vw, 48px);
+      background: #ffffffeb;
+      border-radius: 24px;
+      box-shadow: 0 15px 45px #418eaa1c;
+      line-height: 1.95;
+      color: #45677b;
+    }
+
+    .letter-paper p {
+      margin: 0 0 18px;
+    }
+
+    .letter-paper strong {
+      color: #287fa3;
+    }
+
+    .letter-paper .letter-heading {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.7rem;
+      color: #318eaf;
+      margin-bottom: 25px;
+    }
+
+    .final {
+      min-height: 85vh;
+      background: linear-gradient(160deg, #c7efff, #eafaff 55%, #b8eaff);
+    }
+
+    .final h2 {
+      color: #2786ad;
+    }
+
+    .final-message {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      line-height: 1.7;
+      margin: 25px auto;
+      max-width: 650px;
+      color: #397d9b;
+    }
+
+    .footer {
+      margin-top: 45px;
+      font-size: 0.85rem;
+      color: #64889a;
+    }
+
+    .sparkle {
+      position: absolute;
+      color: #ffffff;
+      opacity: 0.8;
+      animation: float 5s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .sparkle.one { top: 12%; left: 10%; font-size: 2rem; }
+    .sparkle.two { top: 25%; right: 12%; font-size: 1.5rem; animation-delay: 1s; }
+    .sparkle.three { bottom: 15%; left: 15%; font-size: 1.3rem; animation-delay: 2s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    @media (max-width: 600px) {
+      section {
+        padding: 75px 17px;
+      }
+
+      .letter-paper {
+        padding: 23px 19px;
+      }
+
+      .song-card {
+        padding: 15px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<div class="wrap">
-<header class="top"><span>🌙 a little universe</span><span class="heart">for Chandni Dii 🩵</span></header>
-<div class="progress"><span id="progress"></span></div>
 
-<section class="page active" id="p1"><div class="content">
-<div class="eyebrow">a birthday surprise</div>
-<h1 class="title">Happy Birthday,<br>Chandni Dii 🩵</h1>
-<p class="sub">A little universe made with love, just for you.</p>
-<img class="art" src="assets/moonlight-birthday-art.png" alt="Dreamy moonlit birthday illustration of the two siblings with a crown and cyan butterflies">
-<button class="btn" onclick="go(2)">Come into your little universe ✨</button>
-</div></section>
+  <!-- Background song starts after the opening button is pressed -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/tainu-sang-rakha.mp3" type="audio/mpeg">
+  </audio>
 
-<section class="page" id="p2"><div class="content">
-<div class="eyebrow">the one and only</div><h1 class="title">Princess Noor Jahan 👑</h1>
-<p class="sub">My Dampak. My Diii. The queen of this little universe.</p>
-<div class="card"><p class="sub">Some people become family without sharing a home, a surname, or even the same country.</p><p class="sub">You became my sister simply by being you. 🩵</p></div>
-<button class="btn" onclick="go(3)">A little letter for you 💌</button>
-</div></section>
+  <!-- OPENING -->
+  <section class="opening" id="opening">
+    <span class="sparkle one">✧</span>
+    <span class="sparkle two">♡</span>
+    <span class="sparkle three">✦</span>
 
-<section class="page" id="p3"><div class="content">
-<div class="eyebrow">from your brother, with love</div><h1 class="title">A letter for my Diii</h1>
-<div class="card letter">Happy birthday, Chandni dii. 🩵
+    <div class="container">
+      <div class="moon">🌙</div>
+      <p class="eyebrow">A little something made with love</p>
+      <h1>For My<br>Chandni Diiii 🩵</h1>
+      <p class="subtitle">A little surprise awaits...</p>
+      <button class="primary-button" onclick="openSurprise()">
+        Open your surprise, Diiii 🩵
+      </button>
+    </div>
+  </section>
 
-I wish I could be there today to celebrate with you, give you a big hug, and see that beautiful smile in person. Even though miles keep us apart, you have a place in my heart that distance could never touch.
+  <!-- BIRTHDAY REVEAL -->
+  <section class="birthday" id="birthday">
+    <span class="sparkle one">🦋</span>
+    <span class="sparkle two">✧</span>
+    <span class="sparkle three">♡</span>
 
-You mean more to me than I can ever explain properly. I pray this new year of your life brings you peace, good health, happiness, and every beautiful thing you deserve.
+    <div class="container">
+      <div class="big-heart">🩵🌙🦋</div>
+      <p class="eyebrow">Today is all about you</p>
+      <h1>HAPPY BIRTHDAY,<br>CHANDNI DIIII!</h1>
+      <p class="subtitle">
+        To my forever favourite person, my Chandni. 🩵
+      </p>
+    </div>
+  </section>
 
-Keep smiling, keep shining, and never forget how loved you are.
+  <!-- OUR STORY -->
+  <section class="story" id="story">
+    <div class="container">
+      <p class="eyebrow">A little story about us</p>
+      <h2>Who would've thought? 🌙</h2>
 
-Happy birthday, my Princess Noor Jahan. Always your brother. 🩵</div>
-<button class="btn" onclick="go(4)">Some little memories 📷</button>
-</div></section>
+      <p>
+        Who would've thought that a random "Dii" on a Discord server
+        would turn into such a beautiful bond?
+      </p>
 
-<section class="page" id="p4"><div class="content">
-<div class="eyebrow">a little photo corner</div><h1 class="title">My favourite Noor 🩵</h1>
-<p class="sub">A few little glimpses of my favourite Noor.</p>
-<div class="gallery"><img src="assets/chandni-portrait.webp" alt="Chandni portrait"><img src="assets/chandni-full.webp" alt="Chandni in a traditional outfit"></div>
-<button class="btn" onclick="go(5)">Songs that remind me of you 🎶</button>
-</div></section>
+      <div class="quote">
+        "I randomly called you Dii that day, but somewhere along the way,
+        you became family." 🩵
+      </div>
 
-<section class="page" id="p5"><div class="content">
-<div class="eyebrow">a tiny soundtrack for us</div><h1 class="title">Songs for my Diii 🎶</h1>
-<p class="sub">Some songs say the things our hearts don't know how to explain.</p>
-<div class="card">
-<div class="song"><div><strong>Alfaz</strong><small>Our little song</small></div><span class="music-note">♪</span></div>
-<hr style="border:0;border-top:1px solid #9cecff22;margin:20px 0">
-<div class="song"><div><strong>Tainu Sang Rakha</strong><small>For my sister, always</small></div><span class="music-note">♫</span></div>
-<hr style="border:0;border-top:1px solid #9cecff22;margin:20px 0">
-<div class="song"><div><strong>A song sung by me</strong><small>Coming soon… hehe 🎤</small></div><span class="music-note">🩵</span></div>
-</div>
-<p class="sub" style="font-size:14px">We'll add playable audio here once you share the song files or recording.</p>
-<button class="btn" onclick="go(6)">One last little wish 🌙</button>
-</div></section>
+      <p>
+        From that random moment to all our games, late-night VCs,
+        songs, laughter and countless memories... I'm so glad
+        that I found you, Diiii.
+      </p>
+    </div>
+  </section>
 
-<section class="page" id="p6"><div class="content">
-<div class="eyebrow">from far away, with all my heart</div><h1 class="title">May your year be full of light 🩵</h1>
-<p class="sub">Tomorrow, I'll pray for you at the mandir—and share food and cake with 20 children in your name. I hope the love and happiness you deserve find their way back to you a hundredfold.</p>
-<div class="card"><p class="sub">No matter how many miles are between us…</p><h2 style="font-weight:normal;color:#9cecff">you're always my Diii.</h2><p class="sub">Happy Birthday, Princess Noor Jahan 👑</p></div>
-<p class="eyebrow">under the same moon 🌙</p>
-<button class="btn" onclick="go(1)">Read it all again 🩵</button>
-</div></section>
+  <!-- MEMORIES -->
+  <section class="memories" id="memories">
+    <div class="container">
+      <p class="eyebrow">Little pieces of happiness</p>
+      <h2>Our Little Moonlight 🩵</h2>
 
-<div class="navrow"><button class="btn" id="back" onclick="go(current-1)">← Back</button><button class="btn" id="next" onclick="go(current+1)">Next →</button></div>
-<div class="footer">made with love, for my Chandni Dii 🩵</div>
-</div>
-<script>
-let current=1;const total=6;
-function go(n){if(n<1)n=1;if(n>total)n=total;document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById('p'+n).classList.add('active');current=n;document.getElementById('back').style.visibility=n===1?'hidden':'visible';document.getElementById('next').style.visibility=n===total?'hidden':'visible';document.getElementById('progress').style.width=(n/total*100)+'%';window.scrollTo({top:0,behavior:'smooth'});}
-go(1);
-</script>
+      <p class="subtitle">
+        Some moments deserve a little place of their own.
+      </p>
+
+      <div class="image-card">
+        <img
+          src="assets/moonlight-birthday-art.png"
+          alt="A moonlit illustration of us together with cyan butterflies"
+        >
+        <p class="image-caption">
+          A little moon, a few butterflies, and a memory I'll always cherish. 🦋
+        </p>
+      </div>
+
+      <div class="image-card">
+        <img
+          src="assets/chaand-dii-illustration-1.png"
+          alt="Illustration for Chandni Diiii"
+        >
+      </div>
+
+      <div class="image-card">
+        <img
+          src="assets/chaand-dii-illustration-2.png"
+          alt="Another illustration for Chandni Diiii"
+        >
+      </div>
+
+      <p class="placeholder-note">
+        Diiii, I was actually making this illustration for you myself,
+        but birthday aa gaya aur time hi nahi mila. 🥹
+        So, for now, I created this with a little help from AI. Hehe.
+        I'll make one myself and replace this illustration someday.
+        Until then, this one's a little placeholder made with lots of love. 🩵
+      </p>
+    </div>
+  </section>
+
+  <!-- PRINCESS -->
+  <section class="princess" id="princess">
+    <div class="container">
+      <p class="eyebrow">A special title for someone special</p>
+      <h2>Princess Noor Jahan 👑</h2>
+
+      <div class="image-card">
+        <img
+          src="assets/princess-noor-jahan.png"
+          alt="Princess Noor Jahan"
+        >
+      </div>
+
+      <p class="subtitle">
+        Because every princess deserves her own little fairytale. 🩵
+      </p>
+    </div>
+  </section>
+
+  <!-- PLAYLIST -->
+  <section class="playlist" id="playlist">
+    <div class="container">
+      <p class="eyebrow">A few songs, a lot of feelings</p>
+      <h2>Our Little Playlist 🩵</h2>
+
+      <p class="playlist-intro">
+        Some songs make me think of you, some remind me of us,
+        and some are simply here because I know you love them.
+        So here's a little playlist, Diiii. 🎶
+      </p>
+
+      <!-- SONGS I KNOW YOU LOVE -->
+      <div class="playlist-group">
+        <h3>🩵 Songs I Know You Love</h3>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Ek Din Aap Yun Humko Mil Jayenge</div>
+            <span class="song-dedication">
+              A song that feels even more special because I found a sister like you.
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Tera Fitoor</div>
+            <span class="song-dedication">
+              Adding this one because I know you love it, Diiii. 🩵
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Chaand Ne Kaho</div>
+            <span class="song-dedication">
+              Aapke naam se hi chaand yaad aa jaata hai. 🌙
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Saathiyaan – Shreya Ghoshal</div>
+            <span class="song-dedication">
+              One more song for someone who makes my days a little brighter.
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SONGS I DEDICATE TO YOU -->
+      <div class="playlist-group">
+        <h3>🌙 Songs I Dedicate to You</h3>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Alfaaz</div>
+            <span class="song-dedication">
+              Aapki tareef mein kya kahun, Diiii… alfaaz hi nahi hain. 🩵
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Jaan Ho Meri</div>
+            <span class="song-dedication">
+              Tum chaand ho mera, tumse meri chandni. 🌙
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Maiyya</div>
+            <span class="song-dedication">
+              A little song for someone I hold so close to my heart.
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Phoolon Ka Taaron Ka – Jigra</div>
+            <span class="song-dedication">
+              Because some bonds are more precious than words can explain.
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Saari Duniya Ek Taraf Hai</div>
+            <span class="song-dedication">
+              Aur meri Diiii ek taraf. Hehe. 🩵
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Iktara</div>
+            <span class="song-dedication">
+              Some people just become a beautiful part of your story.
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Maahi Ve</div>
+            <span class="song-dedication">
+              A song that brings a smile and reminds me of our little moments.
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Dilruba Haseen</div>
+            <span class="song-dedication">
+              Kabil-e-tareef toh aap hain, Diiii. 🩵
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- GUJARATI PLAYLIST -->
+      <div class="playlist-group">
+        <h3>💙 Our Gujarati Playlist</h3>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Dhun Laagi</div>
+            <span class="song-dedication">
+              For all those Gujarati songs and VCs we enjoy together.
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Kaho Poonam Na</div>
+            <span class="song-dedication">
+              A little Gujarati magic for my Chandni. 🌙
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Tari Madh Mithi Madh Mithi Vaate Maru Man Mohi Gayu</div>
+            <span class="song-dedication">
+              This one belongs in our Gujarati playlist, Diiii. 🩵
+            </span>
+          </div>
+        </div>
+
+        <div class="song-card">
+          <span class="song-heart">♡</span>
+          <div>
+            <div class="song-name">Pa Pa Pagli – Sonu Nigam</div>
+            <span class="song-dedication">
+              One more favourite memory waiting to happen with you.
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <p class="subtitle">
+        More songs, more memories, and many more VCs to come. 🩵
+      </p>
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="letter" id="letter">
+    <div class="container">
+      <p class="eyebrow">From my heart to yours</p>
+      <h2>A Letter for My Diiii 🩵</h2>
+
+      <div class="letter-paper">
+        <div class="letter-heading">To My Chandni Diiii 🩵🌙</div>
+
+        <p><strong>Happiest Birthday, Diiii!</strong> 🥹🩵</p>
+
+        <p>
+          Who would've thought that a random <em>"Dii"</em> on a Discord server
+          would turn into such a beautiful bond? We met, I randomly called you
+          my dii, and from that day, you became my sister. And that day was
+          <strong>Princess Day — 18th November 2025.</strong>
+          A day I'll always remember.
+        </p>
+
+        <p>
+          From playing games together to our countless late-night VCs,
+          singing songs, laughing over the silliest things, and of course,
+          our legendary <em>Dampak moments</em> 😂 We've made so many memories
+          together. We've had our silly fights, misunderstandings and moments
+          when a lack of communication made things difficult. But one thing
+          never changed for me —
+          <strong>aap meri dii thi, ho aur hamesha rahogi.</strong>
+          No matter what happened, that place of yours in my life never changed.
+        </p>
+
+        <p>
+          Honestly, meri real dii aur aap mein mere liye koi difference nahi hai.
+          Blood relation ho ya na ho, you're my sister, my chosen family,
+          and someone I love with all my heart.
+        </p>
+
+        <p>
+          You know what makes me happiest? Your smile and that cute little
+          laugh of yours. Whenever you laugh, it genuinely makes me happy too.
+          I admire your sweet and caring nature, and the way you stay strong.
+          I hope you never lose that smile, Diiii. I wish you endless happiness,
+          success, good health and all the love this world can offer.
+          May you achieve everything you've ever dreamed of. Hamesha khush rahiye,
+          khoob tarakki kariye, apna khayal rakhiye aur kabhi kisi ki nazar na lage. 🧿
+        </p>
+
+        <p>
+          I know I've told you this before, but I'll say it again —
+          <strong>I love you the most, and you're genuinely the best sister
+          I could've asked for.</strong> You mean so much to me, more than
+          I could ever explain through words.
+        </p>
+
+        <p>And now, one promise to you:</p>
+
+        <p>
+          <strong>I'll never leave your back.</strong> I'll always try my best
+          to be your second-best brother (of course, your own brother is the
+          best 😂). Whenever you need me, I'll be there. I'll support you,
+          cheer for you, listen to you and stand beside you. And haan,
+          aapko pareshaan karna toh bilkul nahi chhodunga, hehe.
+          Aapko pareshaan bhi karta rahunga aur pyaar bhi.
+          That's a lifetime commitment! 😂🩵
+        </p>
+
+        <p>
+          I know you don't particularly like such long emotional messages,
+          so sorryyy Diiii. But birthday hai aapka, itna toh banta hai na? Hehe.
+        </p>
+
+        <p>
+          And Diiii, there's something special I wanted to do for you today.
+          Aaj aapka birthday hai, toh I'm going to a mandir, aapke liye puja
+          aur pray karne. I've also spoken to an NGO to arrange food and cake
+          for some children in your name. I hope their little smiles and
+          blessings reach you too. May God always keep you happy, healthy
+          and protected. 🩵
+        </p>
+
+        <p>
+          And one more thing... <strong>I'm beginning a new chapter of my life
+          by registering for CA Foundation today!</strong> 🥹 I don't know
+          where this journey will take me, but I hope one day you'll be proud
+          of your little brother. Having this new beginning on your birthday
+          makes the day even more memorable for me.
+        </p>
+
+        <p>
+          <strong>I love youuu so much, Diiii.</strong> Thank you for being
+          my sister, my Chandni, my Dampak, and such a precious part of my life.
+        </p>
+
+        <p>
+          Stay happy, stay healthy, keep smiling and keep shining,
+          my Princess Noor Jahan.
+        </p>
+
+        <p><em>Once my dii, always my dii.</em> 🩵🌙</p>
+
+        <p style="text-align:right; margin-top:28px;">
+          <strong>Forever your little brother. 🩵</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL WISH -->
+  <section class="final" id="final">
+    <span class="sparkle one">✧</span>
+    <span class="sparkle two">🦋</span>
+    <span class="sparkle three">♡</span>
+
+    <div class="container">
+      <p class="eyebrow">One last thing, Diiii</p>
+      <h2>Keep Shining, My Chandni 🌙</h2>
+
+      <p class="final-message">
+        No matter how far apart we are,
+        you'll always have a little brother cheering for you. 🩵
+      </p>
+
+      <div style="font-size:2.4rem; margin:25px 0;">🩵🌙🦋</div>
+
+      <h2 style="font-size:2rem;">Happiest Birthday, Diiii!</h2>
+
+      <p class="footer">
+        Made with lots and lots of love by your little brother. 🩵
+      </p>
+    </div>
+  </section>
+
+  <script>
+    function openSurprise() {
+      const music = document.getElementById("bgMusic");
+
+      music.volume = 0.45;
+
+      music.play().catch(function(error) {
+        console.log("Music could not start automatically:", error);
+      });
+
+      document.getElementById("birthday").scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+  </script>
+
 </body>
 </html>
