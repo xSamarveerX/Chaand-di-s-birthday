@@ -22,7 +22,34 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-    }
+    } 
+    /* Clickable heart song controls */
+.song-heart {
+  border: none;
+  background: #e9f9ff;
+  color: #43afd2;
+  border-radius: 50%;
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.55rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.song-heart:hover {
+  background: #c9f0ff;
+  transform: scale(1.08);
+}
+
+.song-heart.is-playing {
+  background: #bcecff;
+  color: #167da7;
+  box-shadow: 0 0 0 4px #bcecff55;
+}
 
     html {
       scroll-behavior: smooth;
